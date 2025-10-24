@@ -1,0 +1,14 @@
+{
+  "name": "zerodha-project",
+  "version": "1.0.0",
+  "description": "Main project to run all services",
+  "scripts": {
+    "start": "concurrently \"npm start --prefix backend\" \"npm start --prefix frontend\" \"npm start --prefix dashboard\""
+  },
+  "dependencies": {
+    "chart.js": "^4.5.1",
+    "concurrently": "^8.2.2",
+    "firebase": "^12.4.0",
+    "react-chartjs-2": "^5.3.0"
+  }
+}
